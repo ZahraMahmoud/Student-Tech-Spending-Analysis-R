@@ -1,0 +1,11 @@
+# R session & workspace artifacts
+.RData
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
+# OS & temporary Office files
+.DS_Store
+Thumbs.db
+~$*.pptx
+~$*.docx

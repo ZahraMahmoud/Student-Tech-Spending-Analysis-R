@@ -1,0 +1,101 @@
+student_id,preferred_track,primary_os,internship_completed,r_proficiency_level,employment_status
+STD_1000,AI & ML,macOS,Yes,Beginner,Seeking Internship
+STD_1001,Cybersecurity,Linux,Yes,Intermediate,Employed Part-Time
+STD_1002,AI & ML,Linux,No,Intermediate,Employed Part-Time
+STD_1003,Cybersecurity,Windows,No,Advanced,Seeking Internship
+STD_1004,Cybersecurity,Windows,No,Intermediate,Employed Part-Time
+STD_1005,AI & ML,macOS,No,Intermediate,Employed Part-Time
+STD_1006,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1007,Software Engineering,Windows,No,Intermediate,Full-Time Offer
+STD_1008,Data Science,macOS,No,Beginner,Seeking Internship
+STD_1009,AI & ML,Windows,No,Advanced,Seeking Internship
+STD_1010,AI & ML,Windows,Yes,Intermediate,Seeking Internship
+STD_1011,Data Science,Windows,No,Intermediate,Seeking Internship
+STD_1012,Cybersecurity,,No,Intermediate,Employed Part-Time
+STD_1013,AI & ML,macOS,Yes,Intermediate,Full-Time Offer
+STD_1014,Data Science,Windows,Yes,Intermediate,Seeking Internship
+STD_1015,Software Engineering,macOS,No,Intermediate,Seeking Internship
+STD_1016,AI & ML,Windows,No,Beginner,Seeking Internship
+STD_1017,Data Science,Windows,Yes,Beginner,Full-Time Offer
+STD_1018,Cybersecurity,macOS,No,Beginner,Seeking Internship
+STD_1019,Data Science,Linux,Yes,Beginner,Employed Part-Time
+STD_1020,AI & ML,macOS,No,Advanced,Seeking Internship
+STD_1021,AI & ML,macOS,No,Beginner,Seeking Internship
+STD_1022,AI & ML,macOS,No,Advanced,Full-Time Offer
+STD_1023,Software Engineering,macOS,No,Beginner,Full-Time Offer
+STD_1024,AI & ML,Windows,Yes,Beginner,Seeking Internship
+STD_1025,AI & ML,Windows,Yes,Intermediate,Full-Time Offer
+STD_1026,Data Science,Windows,No,Intermediate,Employed Part-Time
+STD_1027,AI & ML,Windows,No,Intermediate,Full-Time Offer
+STD_1028,Data Science,macOS,No,Intermediate,Seeking Internship
+STD_1029,Software Engineering,Windows,Yes,Intermediate,Employed Part-Time
+STD_1030,Data Science,Windows,Yes,Beginner,Seeking Internship
+STD_1031,Data Science,Windows,Yes,Advanced,Employed Part-Time
+STD_1032,Data Science,macOS,No,Advanced,Seeking Internship
+STD_1033,Cybersecurity,Windows,,Intermediate,Seeking Internship
+STD_1034,Data Science,macOS,No,Beginner,Seeking Internship
+STD_1035,Cybersecurity,Windows,No,Intermediate,Employed Part-Time
+STD_1036,Data Science,Windows,No,Beginner,Seeking Internship
+STD_1037,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1038,Software Engineering,macOS,No,Beginner,Full-Time Offer
+STD_1039,Cybersecurity,Windows,No,Intermediate,Seeking Internship
+STD_1040,Data Science,macOS,No,Advanced,Employed Part-Time
+STD_1041,Cybersecurity,macOS,No,Intermediate,Seeking Internship
+STD_1042,AI & ML,Windows,No,Intermediate,Full-Time Offer
+STD_1043,Cybersecurity,macOS,No,Beginner,Seeking Internship
+STD_1044,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1045,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1046,AI & ML,macOS,No,Advanced,Full-Time Offer
+STD_1047,Data Science,macOS,No,Beginner,Employed Part-Time
+STD_1048,AI & ML,macOS,No,Advanced,Seeking Internship
+STD_1049,Software Engineering,macOS,No,Intermediate,Employed Part-Time
+STD_1050,AI & ML,macOS,Yes,Beginner,Full-Time Offer
+STD_1051,Cybersecurity,macOS,Yes,Intermediate,Employed Part-Time
+STD_1052,AI & ML,macOS,No,Intermediate,Seeking Internship
+STD_1053,Software Engineering,macOS,No,Advanced,Full-Time Offer
+STD_1054,Cybersecurity,Windows,Yes,Advanced,Employed Part-Time
+STD_1055,Software Engineering,macOS,No,Beginner,Employed Part-Time
+STD_1056,Software Engineering,macOS,Yes,Beginner,Seeking Internship
+STD_1057,Cybersecurity,Windows,No,Intermediate,Employed Part-Time
+STD_1058,AI & ML,macOS,Yes,Advanced,Seeking Internship
+STD_1059,AI & ML,Windows,No,Beginner,Employed Part-Time
+STD_1060,Cybersecurity,Windows,Yes,Intermediate,Seeking Internship
+STD_1061,Software Engineering,macOS,No,Intermediate,Employed Part-Time
+STD_1062,Software Engineering,Windows,Yes,Intermediate,Full-Time Offer
+STD_1063,Cybersecurity,macOS,Yes,Beginner,Seeking Internship
+STD_1064,Data Science,macOS,Yes,Intermediate,Full-Time Offer
+STD_1065,Data Science,Windows,No,Advanced,Seeking Internship
+STD_1066,Software Engineering,Windows,No,Beginner,Full-Time Offer
+STD_1067,Data Science,Windows,Yes,Beginner,Employed Part-Time
+STD_1068,Data Science,macOS,No,Advanced,Employed Part-Time
+STD_1069,Data Science,Linux,No,Beginner,Employed Part-Time
+STD_1070,Data Science,macOS,No,Advanced,Full-Time Offer
+STD_1071,Data Science,Windows,Yes,Intermediate,Seeking Internship
+STD_1072,AI & ML,macOS,No,Beginner,Seeking Internship
+STD_1073,Software Engineering,Windows,Yes,Advanced,Employed Part-Time
+STD_1074,Software Engineering,macOS,Yes,Beginner,Employed Part-Time
+STD_1075,Cybersecurity,Windows,No,Intermediate,Employed Part-Time
+STD_1076,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1077,AI & ML,Windows,No,Intermediate,Seeking Internship
+STD_1078,Cybersecurity,Linux,No,Beginner,Employed Part-Time
+STD_1079,Data Science,Windows,No,Beginner,Seeking Internship
+STD_1080,Software Engineering,macOS,No,Advanced,Employed Part-Time
+STD_1081,AI & ML,Linux,Yes,Beginner,Seeking Internship
+STD_1082,AI & ML,Windows,Yes,Intermediate,Seeking Internship
+STD_1083,Software Engineering,Linux,No,Beginner,Seeking Internship
+STD_1084,Cybersecurity,macOS,Yes,Intermediate,Seeking Internship
+STD_1085,Data Science,Windows,Yes,Beginner,Employed Part-Time
+STD_1086,AI & ML,Windows,Yes,Advanced,Seeking Internship
+STD_1087,Data Science,macOS,Yes,Intermediate,Seeking Internship
+STD_1088,AI & ML,Windows,Yes,Beginner,Seeking Internship
+STD_1089,Cybersecurity,macOS,Yes,Beginner,Seeking Internship
+STD_1090,Cybersecurity,Windows,No,Beginner,Seeking Internship
+STD_1091,Software Engineering,macOS,No,Intermediate,Seeking Internship
+STD_1092,Data Science,Windows,No,Beginner,Employed Part-Time
+STD_1093,Data Science,macOS,Yes,Intermediate,Employed Part-Time
+STD_1094,Data Science,Linux,Yes,Beginner,Employed Part-Time
+STD_1095,Data Science,Linux,Yes,Beginner,Seeking Internship
+STD_1096,Cybersecurity,macOS,No,Intermediate,Seeking Internship
+STD_1097,Software Engineering,Windows,No,Intermediate,Full-Time Offer
+STD_1098,Data Science,macOS,Yes,Beginner,Employed Part-Time
+STD_1099,AI & ML,Windows,No,Beginner,Seeking Internship

@@ -1,0 +1,6 @@
+"variable","n","skewness","shapiro_W","shapiro_p","distribution"
+"weekly_study_hours",99,-0.192,0.989,0.5754,"Normal"
+"monthly_tech_spending_usd",99,1.037,0.933,1e-04,"Right-Skewed"
+"gpa",99,-0.182,0.981,0.1728,"Normal"
+"online_courses_completed",100,0.835,0.928,0,"Right-Skewed"
+"monthly_coffee_spending_usd",100,0.202,0.988,0.5077,"Normal"

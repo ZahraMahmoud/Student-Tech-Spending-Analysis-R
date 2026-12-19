@@ -1,0 +1,6 @@
+"variable","n","n_missing","mean","median","variance","sd","IQR","min","max","skewness"
+"weekly_study_hours",99,1,21.524,21.4,20.663,4.546,5.1,8.9,31.3,-0.192
+"monthly_tech_spending_usd",99,1,75.073,69.51,1888.497,43.457,56.74,2.58,226.27,1.037
+"gpa",99,1,3.272,3.24,0.149,0.387,0.535,2.36,4,-0.182
+"online_courses_completed",100,0,2.89,3,3.008,1.734,2,0,9,0.835
+"monthly_coffee_spending_usd",100,0,44.932,45.265,133.808,11.568,15.895,20.02,76.59,0.202

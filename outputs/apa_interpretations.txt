@@ -1,0 +1,5 @@
+A chi-square test of independence examined the association between preferred track and internship completion. Expected counts met standard assumptions, chi-square(3, N = 99) = 4.58, p = .205, Cramer's V = .22 (small effect). The association was not statistically significant.
+
+A chi-square test of independence examined the association between preferred track and employment status. 3 of 12 expected counts were below 5 (min = 3.06), so a Monte-Carlo p-value (100,000 simulations) is reported, chi-square(6, N = 100) = 23.60, Monte-Carlo p < .001, Cramer's V = .34 (medium effect). The association was statistically significant.
+
+A one-way ANOVA showed a statistically significant difference in weekly study hours across R proficiency levels, F(2, 96) = 9.97, p < .001, eta-squared = .172 (confirmed by Kruskal-Wallis H(2) = 17.57, p < .001). Post-hoc Tukey HSD comparisons indicated that Advanced R students studied significantly more (M = 25.44 h, SD = 3.34) than both Intermediate (M = 21.04 h, p = .001) and Beginner (M = 20.30 h, p < .001) peers, whereas Beginner and Intermediate groups did not differ significantly (p = .702).
